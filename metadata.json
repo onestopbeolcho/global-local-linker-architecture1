@@ -1,0 +1,9 @@
+{
+  "name": "GLORY: Global Local Linker",
+  "short_name": "GLORY",
+  "description": "현지인 마스터가 답변을 작성하고 미션을 수행하기 위한 글로벌 로컬 연결 플랫폼",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ]
+}
